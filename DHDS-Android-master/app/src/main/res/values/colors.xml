@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+   <!-- <color name="colorPrimary">#2196F3</color>
+    <color name="colorPrimaryDark">#1976D2</color>
+    <color name="colorAccent">#03A9F4</color>-->
+    <color name="white">#FFFFFF</color>
+    <color name="gainsboro">#DCDCDC</color>
+    <color name="darkgray">#A9A9A9</color>
+    <color name="colorPrimaryLight">#BBDEFB</color>
+    <!--<color name="colorPrimary">#6200EE</color>-->
+    <color name="colorPrimary">#125196</color>
+    <color name="colorPrimaryDark">#DADCE0</color>
+    <color name="colorAccent">#E0E0E0</color>
+    <color name="toolbarIconColor">#FFFFFF</color>
+    <color name="loginPageBackgroundColor">#FFFFFF</color>
+    <color name="trackingPageBackgroundColor">#FFFFFF</color>
+ <color name="smokeWhite">#F5F5F5</color>
+ <color name="red">#C70039 </color>
+</resources>
